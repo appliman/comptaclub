@@ -44,3 +44,4 @@ jobs:
           name: ComptaClub
           path: artifacts/ComptaClub.zip
           if-no-files-found: error
+          retention-days: 5
